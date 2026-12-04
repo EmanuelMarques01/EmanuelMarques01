@@ -1,7 +1,4 @@
 
--  Do marketing ao TI 
--  Cybersec
-  
 🇧🇷 Morando em Concórdia - SC, Brazil <br>
 
 
