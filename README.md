@@ -1,5 +1,4 @@
-
-🇧🇷 Morando em Concórdia - SC, Brazil <br>
+Cybersec
 
 
  
